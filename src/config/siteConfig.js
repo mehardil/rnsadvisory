@@ -43,12 +43,11 @@ export const siteConfig = {
 
   socials: [
     { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/rns-global-partners' },
-    { id: 'facebook', label: 'Facebook', href: 'https://facebook.com/rnsglobalpartners' },
-    { id: 'instagram', label: 'Instagram', href: 'https://instagram.com/rnsglobalpartners' },
+    { id: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/people/Rnsglobalpartners/61597156912857/' },
     { id: 'x', label: 'X', href: 'https://x.com/rnsglobalpartners' },
     { id: 'youtube', label: 'YouTube', href: 'https://youtube.com/@rnsglobalpartners' },
     { id: 'whatsapp', label: 'WhatsApp', href: 'https://wa.me/971555396858' },
-    { id: 'meta', label: 'Meta', href: 'https://www.facebook.com/rnsglobalpartners' },
+    { id: 'meta', label: 'Meta', href: 'https://www.facebook.com/people/Rnsglobalpartners/61597156912857/' },
     { id: 'tiktok', label: 'TikTok', href: 'https://tiktok.com/@rnsglobalpartners' },
   ],
 
